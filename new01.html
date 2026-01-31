@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ch-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: #eee;
+        margin: 0;
+        height: 100vh;
+
+        /* 添加背景图片 */
+        background-image: url("https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80");
+        /* 背景图覆盖整个页面 */
+        background-size: cover;
+        /* 背景图固定，滚动页面时背景不动 */
+        background-attachment: fixed;
+      }
+      /* 第二步：添加深色半透明覆盖层，让文字更清晰 */
+      body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        /* 半透明黑色背景，0.3表示30%透明度 */
+        background-color: rgba(0, 0, 0, 0.3);
+        /* 将这个层放到最底层 */
+        z-index: -1;
+      }
+
+      .flex {
+        display: flex;
+      }
+      .flex1 {
+        flex: 1;
+      }
+      .flex2 {
+        flex: 2;
+      }
+      .flex3 {
+        flex: 3;
+      }
+      .column {
+        flex-direction: column;
+      }
+      .white {
+        background-color: #fff;
+      }
+      .mg8 {
+        margin: 8px;
+      }
+      .mgt8 {
+        margin-top: 8px;
+      }
+      .mgr8 {
+        margin-right: 8px;
+      }
+      .shadow {
+        box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+      }
+      .inner-box {
+        /* 使用RGBA：白色，透明度50% */
+        background-color: rgb(255, 255, 255, 0.01);
+      }
+    </style>
+  </head>
+  <body class="flex column">
+    <!--主区域-->
+    <div class="white flex flex1 shadow inner-box" style="flex: 9">
+      <!--头像与音乐-->
+      <div class="white flex column mgr8 shadow inner-box" style="flex: 2">
+        <!--头像区-->
+        <div
+          class="white flex mgt8 shadow column flex3 inner-box"
+          style="align-items: center; justify-content: center"
+        >
+          <img
+            src="zhiyang.jpg"
+            alt="图片显示失败"
+            width="200"
+            height="200"
+            title="我是只阳超人！"
+            style="border-radius: 50%"
+          />
+          <p style="color: rgba(94, 150, 147, 0.85)">
+            小茉莉，请不要把我忘记。
+          </p>
+        </div>
+        <!--音乐区-->
+        <div class="white flex mgt8 shadow inner-box" style="flex: 4"></div>
+      </div>
+
+      <!--内容区-->
+      <div class="white flex column shadow inner-box" style="flex: 7">
+        <!--展示与时间区-->
+        <div class="white flex mgt8 shadow inner-box" style="flex: 3">
+          <!--展示区-->
+          <div class="white flex flex2 shadow inner-box" style="padding: 20px">
+            <!--个人信息-->
+            <div
+              class="white flex flex1 column mgr8 shadow inner-box"
+              style="padding: 20px"
+            >
+              <p>个人状态栏</p>
+              <ul>
+                <li>年龄：25岁</li>
+                <li>职业：赛博游民</li>
+                <li>爱好：编程、阅读、写作</li>
+                <li>我是只阳超人！</li>
+              </ul>
+            </div>
+
+            <!--展示内容-->
+            <div
+              class="white flex flex3 mgr8 shadow column inner-box"
+              style="padding: 20px; border: 2px solid #69d9f2"
+            >
+              <p>我抚摸的手指尖，</p>
+              <p>变成看向你的瞳孔</p>
+              <p>你的岁月在对我开阖。</p>
+              <p>一整个夏天我失去言说和书写，</p>
+              <p>只会干燥地呼吸，</p>
+              <p>像一条搁浅的金鱼，</p>
+              <p>在阳光中为陆地留下身体的语言。</p>
+            </div>
+          </div>
+
+          <!--时间区-->
+          <div
+            class="white flex flex1 mgr8 shadow column inner-box"
+            style="align-items: center; justify-content: center; padding: 20px"
+          >
+            <p>时间：二零二四年六月</p>
+            <p>地点：只阳赛博空间</p>
+            <img
+              src="clock.jpg"
+              alt="图片显示失败"
+              width="200"
+              height="200"
+              title="动态图有待完善"
+              style="border-radius: 50%"
+            />
+          </div>
+        </div>
+        <!--写作与记录区-->
+        <div class="white flex mgt8 shadow inner-box" style="flex: 4">
+          <!--写作区-->
+          <div class="white flex flex1 mgr8 shadow inner-box"></div>
+          <!--记录区-->
+          <div class="white flex flex3 column mgr8 shadow inner-box">
+            <!--记录项-->
+            <div class="white flex flex1 shadow inner-box">
+              <div
+                class="white flex flex1 mg8 shadow"
+                style="background-color: #69d9f21c"
+              ></div>
+              <div
+                class="white flex flex1 mg8 shadow"
+                style="background-color: #6997f22a"
+              ></div>
+              <div
+                class="white flex flex1 mg8 shadow"
+                style="background-color: #69d9f23e"
+              ></div>
+            </div>
+            <!--杂项目-->
+            <div class="white flex flex1 shadow inner-box">
+              <div
+                class="white flex flex1 mg8 shadow"
+                style="background-color: #97f2691c"
+              ></div>
+              <div
+                class="white flex flex1 mg8 shadow"
+                style="background-color: #6997f22a"
+              ></div>
+              <div
+                class="white flex flex1 mg8 shadow"
+                style="background-color: #69d9f23e"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--底部区域-->
+    <div class="white flex mgt8 shadow inner-box" style="flex: 1"></div>
+  </body>
+</html>
